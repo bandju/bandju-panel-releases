@@ -1,46 +1,54 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "releaseVersion": "1.12.3",
+  "releaseVersion": "1.13.0",
   "scope": "both",
-  "version": "1.12.3",
-  "publishedAt": "2026-11-19T17:31:03.000Z",
-  "notes": "Панель обновляет NGINX сайта-заглушки до 1.30.7 и устраняет CVE-2026-123007. Работающая заглушка обновится автоматически после обновления панели на VPS.\nИсправили обновление адресов клиентских подключений при смене сохранённого SSH-адреса VPS. Лаунчер проверяет, что новый адрес является публичным IPv4.",
-  "pub_date": "2026-11-19T17:31:03.000Z",
+  "version": "1.13.0",
+  "publishedAt": "2026-11-28T12:44:16.000Z",
+  "notes": "Telegram Web Proxy. Раньше на сервере был один общий доступ к Telegram. Теперь в разделе «Доступы» можно создать несколько персональных доступов и выдать каждому пользователю свои ссылки и QR-коды для MTProto и Telegram Web Proxy. Для каждого доступа можно задать срок действия, ограничить объём трафика или отключить его отдельно. Ссылки и QR-коды также доступны на веб-странице подписки. Для Telegram Web Proxy нужен настроенный HTTPS-домен.\nHTTPS-прокси в XRay. Пригодится на рабочих компьютерах, где ограничена установка программ. Подключение можно настроить через браузерное расширение с поддержкой HTTPS-прокси и авторизации. Через прокси пойдёт трафик браузера. В Bandju можно выбрать порт, выдать каждому пользователю свой логин и пароль и задать срок действия и лимит трафика, как у доступа Telegram.\nKeenetic (бета). Настраивать маршрутизацию домашней сети стало удобнее. В лаунчере можно импортировать профили AmneziaWG на роутер и назначать VPN-подключениям списки доменов и IP-адресов из каталога, по ссылке или вручную. Правила работают на самом роутере и применяются к подключённым устройствам. Через VPS можно направлять только выбранные сайты и сервисы. Так его IP используется там, где действительно нужен VPN.\nРезервные копии. Добавили поддержку настроек и доступов Telegram и HTTPS-прокси.\nИсправления. Исправили ранее обнаруженные ошибки.\nДля новых возможностей Telegram и HTTPS-прокси обновите лаунчер и панель на VPS.",
+  "pub_date": "2026-11-28T12:44:16.000Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.12.3/Bandju-Panel_1.12.3_windows_x64_setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVh5NU9vODN3MStvR1dVd3BXS1hXeUFVUm9KZGRrUXNlcGMwSFB5QWFJdjVOVGxKTVhLNytydVh4TVZ3Q3NTVEtyRldieEFKVDlhZHhxdmlJbUNOTkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTEwNjg0CWZpbGU6QmFuZGp1IFBhbmVsXzEuMTIuM194NjQtc2V0dXAuZXhlCmlOU0lVWEVwYXRzSkVlWXcvT1ZRZkRERTBzTmYrR05wckUxbHVpUmJzVFFrK2J5K3ppVytrd01SdEkvenVFTmt5eUtLRC9yYzZvdjhnS1Y0TzM1dURnPT0K"
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_windows_x64_setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTWN1cUxiaVkwNjNjdDQyaWg5dGdUN05qenNZUXd1YXR4Wk9LUHFyNjcrZU5iS1FKMmsvTWNheWp0TDdEYlJNN3JKUkdGazMrVmhCckFpbndDWHUzZEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyNjgyCWZpbGU6QmFuZGp1IFBhbmVsXzEuMTMuMF94NjQtc2V0dXAuZXhlCmhaVFpieXFhR1FzWlk4Q29hRWFSOUptN2VhM244ejdsaWkyM2hRVmNPck9tWDdPRjRaMWpyWGF6Z25kR2lPdHZHQzJydWtWWWYyb3l2Z2xDc1lwSEFnPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.12.3/Bandju-Panel_1.12.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVpqZUZtME8yK3NSeVJZdWl5MExodWVQZjRWbDdiTVZkWlUvM1NwNjVVTDZ1Mk12cnJnalllY083eHdXRkdZZkMrckU3OXRqekhpemxOajYzK29WN3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTEwNjkyCWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKdkR6cFlaTXBaUFB6cjhJL0RNdHNRU0RxQWQwR3UrNHFSZHRFdy9McFQxdVUwL2tyMzRUWjJzVWNOeG1UWWR4YXNkS054MGdYcDRmK0RTakpWVzN5Q2c9PQo="
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVFzQi9XcjE1RGpZNm10OWE4Mi84RTBhRVhGN1piRDBEZ2xydCsxOU9ROERxdDFpZXBpTkROdHRrMmcyMU15N3R2MzQ5ZEdycUprWUZsUHVqZ0FDM2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyMzkxCWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKeVArZW9YQ2tCMVBxNXptMTBVTG5IVndIWDI3M3JYL0h2MFNVdHJpM25CVEhOWFdhVG1sNUordEp1ZDFRMWdRaWlzNUZTQWZ2QmErSEUvbmZyQnFhQVE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.12.3/Bandju-Panel_1.12.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVpqZUZtME8yK3NSeVJZdWl5MExodWVQZjRWbDdiTVZkWlUvM1NwNjVVTDZ1Mk12cnJnalllY083eHdXRkdZZkMrckU3OXRqekhpemxOajYzK29WN3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTEwNjkyCWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKdkR6cFlaTXBaUFB6cjhJL0RNdHNRU0RxQWQwR3UrNHFSZHRFdy9McFQxdVUwL2tyMzRUWjJzVWNOeG1UWWR4YXNkS054MGdYcDRmK0RTakpWVzN5Q2c9PQo="
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVFzQi9XcjE1RGpZNm10OWE4Mi84RTBhRVhGN1piRDBEZ2xydCsxOU9ROERxdDFpZXBpTkROdHRrMmcyMU15N3R2MzQ5ZEdycUprWUZsUHVqZ0FDM2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyMzkxCWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKeVArZW9YQ2tCMVBxNXptMTBVTG5IVndIWDI3M3JYL0h2MFNVdHJpM25CVEhOWFdhVG1sNUordEp1ZDFRMWdRaWlzNUZTQWZ2QmErSEUvbmZyQnFhQVE9PQo="
     }
   },
   "releaseNotes": {
     "ru": [
-      "Панель обновляет NGINX сайта-заглушки до 1.30.7 и устраняет CVE-2026-123007. Работающая заглушка обновится автоматически после обновления панели на VPS.",
-      "Исправили обновление адресов клиентских подключений при смене сохранённого SSH-адреса VPS. Лаунчер проверяет, что новый адрес является публичным IPv4."
+      "Telegram Web Proxy. Раньше на сервере был один общий доступ к Telegram. Теперь в разделе «Доступы» можно создать несколько персональных доступов и выдать каждому пользователю свои ссылки и QR-коды для MTProto и Telegram Web Proxy. Для каждого доступа можно задать срок действия, ограничить объём трафика или отключить его отдельно. Ссылки и QR-коды также доступны на веб-странице подписки. Для Telegram Web Proxy нужен настроенный HTTPS-домен.",
+      "HTTPS-прокси в XRay. Пригодится на рабочих компьютерах, где ограничена установка программ. Подключение можно настроить через браузерное расширение с поддержкой HTTPS-прокси и авторизации. Через прокси пойдёт трафик браузера. В Bandju можно выбрать порт, выдать каждому пользователю свой логин и пароль и задать срок действия и лимит трафика, как у доступа Telegram.",
+      "Keenetic (бета). Настраивать маршрутизацию домашней сети стало удобнее. В лаунчере можно импортировать профили AmneziaWG на роутер и назначать VPN-подключениям списки доменов и IP-адресов из каталога, по ссылке или вручную. Правила работают на самом роутере и применяются к подключённым устройствам. Через VPS можно направлять только выбранные сайты и сервисы. Так его IP используется там, где действительно нужен VPN.",
+      "Резервные копии. Добавили поддержку настроек и доступов Telegram и HTTPS-прокси.",
+      "Исправления. Исправили ранее обнаруженные ошибки.",
+      "Для новых возможностей Telegram и HTTPS-прокси обновите лаунчер и панель на VPS."
     ],
     "en": [
-      "The panel updates the placeholder site to NGINX 1.30.7 and fixes CVE-2026-123007. Running placeholder sites update automatically after you update the panel on the VPS.",
-      "Fixed client endpoint updates when changing a saved VPS SSH address. The launcher checks that the new address is a public IPv4 address."
+      "Telegram Web Proxy. Previously, a server had one shared Telegram access profile. In Access, you can now create individual profiles and give each user their own MTProto and Telegram Web Proxy links and QR codes. Each profile can have an expiry date and a traffic limit, and can be disabled individually. The links and QR codes also appear on the subscription web page. Telegram Web Proxy requires a configured HTTPS domain.",
+      "HTTPS proxy in XRay. Useful on work computers where software installation is restricted. You can connect through a browser extension that supports HTTPS proxies and authentication. Browser traffic goes through the proxy. In Bandju, you can select the port, give each user their own username and password, and set an expiry date and a traffic limit just as with Telegram access.",
+      "Keenetic (beta). Home network routing is easier to set up. From the launcher, you can import AmneziaWG profiles to your router and assign domain and IP address lists to VPN connections from the catalog, from a link, or manually. The router applies these rules to connected devices. You can route only selected websites and services through the VPS, so its IP address is used where the VPN is needed.",
+      "Backups. Added support for Telegram and HTTPS proxy settings and access profiles.",
+      "Fixes. Fixed previously identified issues.",
+      "Update both the launcher and the panel on your VPS to use the new Telegram and HTTPS proxy features."
     ]
   },
   "launcher": {
-    "version": "1.12.3",
+    "version": "1.13.0",
     "downloads": {
       "macos": {
-        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.12.3/Bandju-Panel_1.12.3_universal.dmg",
-        "sha256": "9aae7b31ac4ff7671cfb8de84c9373a216a17dca09f295b67379cba39cc13a82"
+        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_universal.dmg",
+        "sha256": "41cf7ed363f54f578be5ca02596f2cc6bda461356fc4bbcf92b4859c6136d245"
       },
       "windows": {
-        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.12.3/Bandju-Panel_1.12.3_windows_x64_setup.exe",
-        "sha256": "84d965f8d1d428b12c1bdf8ba349c83e6330a881ab9339449be30254d7361c94"
+        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_windows_x64_setup.exe",
+        "sha256": "5f029321f6195d5b43afc853a171213bb97c57ee2b6fbea706ec346d1a1952a9"
       }
     },
     "panelUpdateContract": 1
@@ -58,20 +66,20 @@
   "panelUpdates": {
     "contract": 1,
     "panel": {
-      "version": "1.12.3",
-      "image": "ghcr.io/bandju/bandju-panel:1.12.3",
+      "version": "1.13.0",
+      "image": "ghcr.io/bandju/bandju-panel:1.13.0",
       "stableImage": "ghcr.io/bandju/bandju-panel:stable",
       "fallbackImages": [
-        "ghcr.dockerproxy.net/bandju/bandju-panel:1.12.3"
+        "ghcr.dockerproxy.net/bandju/bandju-panel:1.13.0"
       ],
-      "buildRef": "1.12.3+a161eb8",
-      "digest": "sha256:5e3f4ca6436ef988625cbd0917c8cc8e805581bd7ba31564d00c92b68b48d816"
+      "buildRef": "1.13.0+abdf4a6",
+      "digest": "sha256:ae7acccd7b6688f9c81bf454c4d144078062cd0a1de16d7349eb99d34a88475d"
     }
   },
   "operationalConfig": {
     "schemaVersion": 1,
-    "revision": 10,
-    "publishedAt": "2026-11-19T16:58:04Z",
+    "revision": 11,
+    "publishedAt": "2026-11-26T15:31:47Z",
     "panelImageMirrorRegistries": [
       "ghcr.dockerproxy.net"
     ],
@@ -127,8 +135,8 @@
         "ghcr.dockerproxy.net/xtls/xray-core:26.6.1@sha256:3943bddece5fab72308a4415917f0391917b7b81ddbf50708988b89e6e2bd213"
       ],
       "mtproxy": [
-        "ghcr.io/bandju/mtproxy:telemt-3.5.5@sha256:74396cd10181d2e5f724bf42b48870182e32503febe9419f33a2f835c642f4bb",
-        "ghcr.dockerproxy.net/bandju/mtproxy:telemt-3.5.5@sha256:74396cd10181d2e5f724bf42b48870182e32503febe9419f33a2f835c642f4bb"
+        "ghcr.io/bandju/mtproxy:telemt-3.5.17@sha256:ec8ca3af96093de5e8d3b0d43b1ceaae43aff1fde66ea84a51413dcb1d93c194",
+        "ghcr.dockerproxy.net/bandju/mtproxy:telemt-3.5.17@sha256:ec8ca3af96093de5e8d3b0d43b1ceaae43aff1fde66ea84a51413dcb1d93c194"
       ],
       "panel-runtime-base": [
         "ghcr.io/bandju/runtime-python:panel-ctx-af3cc00ec8bcf7f6dabc221c0d4ba86361b407fcd10c8cf4b9eba473bfb0a8a7@sha256:1d5e6894be5b5a2f0aea7cf7d6bc3a9dd8298d24d4e6ebf9dbe6cb512581a728",
