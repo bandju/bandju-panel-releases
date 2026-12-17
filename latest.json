@@ -1,54 +1,58 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "releaseVersion": "1.13.0",
+  "releaseVersion": "1.13.2",
   "scope": "both",
-  "version": "1.13.0",
-  "publishedAt": "2026-11-28T12:44:16.000Z",
-  "notes": "Telegram Web Proxy. Раньше на сервере был один общий доступ к Telegram. Теперь в разделе «Доступы» можно создать несколько персональных доступов и выдать каждому пользователю свои ссылки и QR-коды для MTProto и Telegram Web Proxy. Для каждого доступа можно задать срок действия, ограничить объём трафика или отключить его отдельно. Ссылки и QR-коды также доступны на веб-странице подписки. Для Telegram Web Proxy нужен настроенный HTTPS-домен.\nHTTPS-прокси в XRay. Пригодится на рабочих компьютерах, где ограничена установка программ. Подключение можно настроить через браузерное расширение с поддержкой HTTPS-прокси и авторизации. Через прокси пойдёт трафик браузера. В Bandju можно выбрать порт, выдать каждому пользователю свой логин и пароль и задать срок действия и лимит трафика, как у доступа Telegram.\nKeenetic (бета). Настраивать маршрутизацию домашней сети стало удобнее. В лаунчере можно импортировать профили AmneziaWG на роутер и назначать VPN-подключениям списки доменов и IP-адресов из каталога, по ссылке или вручную. Правила работают на самом роутере и применяются к подключённым устройствам. Через VPS можно направлять только выбранные сайты и сервисы. Так его IP используется там, где действительно нужен VPN.\nРезервные копии. Добавили поддержку настроек и доступов Telegram и HTTPS-прокси.\nИсправления. Исправили ранее обнаруженные ошибки.\nДля новых возможностей Telegram и HTTPS-прокси обновите лаунчер и панель на VPS.",
-  "pub_date": "2026-11-28T12:44:16.000Z",
+  "version": "1.13.2",
+  "publishedAt": "2026-12-17T07:59:11.000Z",
+  "notes": "В Telegram теперь можно включить только MTProto, только WEB-прокси или оба способа подключения сразу.\nВ AmneziaWG, XRay, Hysteria2 и Cascade добавили выбор порта WARP. В Cascade для каждого выхода можно выбрать свой порт.\nПанель теперь учитывает заданный вручную IPv4 в ссылках и конфигурациях AmneziaWG, XRay и MTProto, а также при проверке DNS домена.\nВ Happ правила маршрутизации теперь работают и в подписках с автовыбором подключений.\nСнизили нагрузку на VPS при фоновом сборе статистики. Учёт трафика и проверка лимитов продолжают работать при закрытом лаунчере.\nИсправили учёт трафика после перезапуска XRay. В Hysteria2 устранили обрыв первого подключения после снятия лимита и исправили отображение выходного IP после смены порта WARP.\nВ модуле Keenetic можно включить «Эксклюзивный маршрут» для всех выбранных списков или для каждого по отдельности.\nОбновите лаунчер и панель на VPS. Если используете Cascade, обновите панели на всех VPS связки.",
+  "pub_date": "2026-12-17T07:59:11.000Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_windows_x64_setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTWN1cUxiaVkwNjNjdDQyaWg5dGdUN05qenNZUXd1YXR4Wk9LUHFyNjcrZU5iS1FKMmsvTWNheWp0TDdEYlJNN3JKUkdGazMrVmhCckFpbndDWHUzZEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyNjgyCWZpbGU6QmFuZGp1IFBhbmVsXzEuMTMuMF94NjQtc2V0dXAuZXhlCmhaVFpieXFhR1FzWlk4Q29hRWFSOUptN2VhM244ejdsaWkyM2hRVmNPck9tWDdPRjRaMWpyWGF6Z25kR2lPdHZHQzJydWtWWWYyb3l2Z2xDc1lwSEFnPT0K"
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.2/Bandju-Panel_1.13.2_windows_x64_setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVVVVGp2dmppM0tSN1ZBVkh6cTQ0MXZYYkkrZzFxZlpsejhnRXB6VElxemsxZGUwb2hoSEd0aEVKUGVqZlNqRlQ2dk1VcHRhb0k1a0NvOUFlbkVtemc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3NDAzCWZpbGU6QmFuZGp1IFBhbmVsXzEuMTMuMl94NjQtc2V0dXAuZXhlCm1XQ2VMZ1N5WjBva3BUSkpwOTA4NWVFSDdVWUw5cG9RUnptT0dzSXNWRnF6WWJZQ2VqejdKTytsNXZkd24wY3UrOGNla2x5eTAremZWcWcrY3FtUEJ3PT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVFzQi9XcjE1RGpZNm10OWE4Mi84RTBhRVhGN1piRDBEZ2xydCsxOU9ROERxdDFpZXBpTkROdHRrMmcyMU15N3R2MzQ5ZEdycUprWUZsUHVqZ0FDM2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyMzkxCWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKeVArZW9YQ2tCMVBxNXptMTBVTG5IVndIWDI3M3JYL0h2MFNVdHJpM25CVEhOWFdhVG1sNUordEp1ZDFRMWdRaWlzNUZTQWZ2QmErSEUvbmZyQnFhQVE9PQo="
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.2/Bandju-Panel_1.13.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTWRiTDgwSFpqUmZLTy9qWGM4V25SSTUyK0t5c0tyek5YYldmdGFNYzFTcmVMczFHeDJPYU51bUl2QTJQaisvczl2Szh0UFpPbzFJcUkyemtoM0ZNNUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk4NzQ2CWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKQXI0am0wNUF0NThLRmFPa0NQeVQ4ZmtpL1pMaWJSdyt0TXNRZnhqMmFERlhkZGpNL1JsSDJzTzMwcGlSaldVQXRsakZ2SjlXNlhHb1hUR0pQZGFtQnc9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVFzQi9XcjE1RGpZNm10OWE4Mi84RTBhRVhGN1piRDBEZ2xydCsxOU9ROERxdDFpZXBpTkROdHRrMmcyMU15N3R2MzQ5ZEdycUprWUZsUHVqZ0FDM2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyMzkxCWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKeVArZW9YQ2tCMVBxNXptMTBVTG5IVndIWDI3M3JYL0h2MFNVdHJpM25CVEhOWFdhVG1sNUordEp1ZDFRMWdRaWlzNUZTQWZ2QmErSEUvbmZyQnFhQVE9PQo="
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.2/Bandju-Panel_1.13.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTWRiTDgwSFpqUmZLTy9qWGM4V25SSTUyK0t5c0tyek5YYldmdGFNYzFTcmVMczFHeDJPYU51bUl2QTJQaisvczl2Szh0UFpPbzFJcUkyemtoM0ZNNUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk4NzQ2CWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKQXI0am0wNUF0NThLRmFPa0NQeVQ4ZmtpL1pMaWJSdyt0TXNRZnhqMmFERlhkZGpNL1JsSDJzTzMwcGlSaldVQXRsakZ2SjlXNlhHb1hUR0pQZGFtQnc9PQo="
     }
   },
   "releaseNotes": {
     "ru": [
-      "Telegram Web Proxy. Раньше на сервере был один общий доступ к Telegram. Теперь в разделе «Доступы» можно создать несколько персональных доступов и выдать каждому пользователю свои ссылки и QR-коды для MTProto и Telegram Web Proxy. Для каждого доступа можно задать срок действия, ограничить объём трафика или отключить его отдельно. Ссылки и QR-коды также доступны на веб-странице подписки. Для Telegram Web Proxy нужен настроенный HTTPS-домен.",
-      "HTTPS-прокси в XRay. Пригодится на рабочих компьютерах, где ограничена установка программ. Подключение можно настроить через браузерное расширение с поддержкой HTTPS-прокси и авторизации. Через прокси пойдёт трафик браузера. В Bandju можно выбрать порт, выдать каждому пользователю свой логин и пароль и задать срок действия и лимит трафика, как у доступа Telegram.",
-      "Keenetic (бета). Настраивать маршрутизацию домашней сети стало удобнее. В лаунчере можно импортировать профили AmneziaWG на роутер и назначать VPN-подключениям списки доменов и IP-адресов из каталога, по ссылке или вручную. Правила работают на самом роутере и применяются к подключённым устройствам. Через VPS можно направлять только выбранные сайты и сервисы. Так его IP используется там, где действительно нужен VPN.",
-      "Резервные копии. Добавили поддержку настроек и доступов Telegram и HTTPS-прокси.",
-      "Исправления. Исправили ранее обнаруженные ошибки.",
-      "Для новых возможностей Telegram и HTTPS-прокси обновите лаунчер и панель на VPS."
+      "В Telegram теперь можно включить только MTProto, только WEB-прокси или оба способа подключения сразу.",
+      "В AmneziaWG, XRay, Hysteria2 и Cascade добавили выбор порта WARP. В Cascade для каждого выхода можно выбрать свой порт.",
+      "Панель теперь учитывает заданный вручную IPv4 в ссылках и конфигурациях AmneziaWG, XRay и MTProto, а также при проверке DNS домена.",
+      "В Happ правила маршрутизации теперь работают и в подписках с автовыбором подключений.",
+      "Снизили нагрузку на VPS при фоновом сборе статистики. Учёт трафика и проверка лимитов продолжают работать при закрытом лаунчере.",
+      "Исправили учёт трафика после перезапуска XRay. В Hysteria2 устранили обрыв первого подключения после снятия лимита и исправили отображение выходного IP после смены порта WARP.",
+      "В модуле Keenetic можно включить «Эксклюзивный маршрут» для всех выбранных списков или для каждого по отдельности.",
+      "Обновите лаунчер и панель на VPS. Если используете Cascade, обновите панели на всех VPS связки."
     ],
     "en": [
-      "Telegram Web Proxy. Previously, a server had one shared Telegram access profile. In Access, you can now create individual profiles and give each user their own MTProto and Telegram Web Proxy links and QR codes. Each profile can have an expiry date and a traffic limit, and can be disabled individually. The links and QR codes also appear on the subscription web page. Telegram Web Proxy requires a configured HTTPS domain.",
-      "HTTPS proxy in XRay. Useful on work computers where software installation is restricted. You can connect through a browser extension that supports HTTPS proxies and authentication. Browser traffic goes through the proxy. In Bandju, you can select the port, give each user their own username and password, and set an expiry date and a traffic limit just as with Telegram access.",
-      "Keenetic (beta). Home network routing is easier to set up. From the launcher, you can import AmneziaWG profiles to your router and assign domain and IP address lists to VPN connections from the catalog, from a link, or manually. The router applies these rules to connected devices. You can route only selected websites and services through the VPS, so its IP address is used where the VPN is needed.",
-      "Backups. Added support for Telegram and HTTPS proxy settings and access profiles.",
-      "Fixes. Fixed previously identified issues.",
-      "Update both the launcher and the panel on your VPS to use the new Telegram and HTTPS proxy features."
+      "You can now enable MTProto, the WEB proxy or both for Telegram.",
+      "You can now choose the WARP port in AmneziaWG, XRay, Hysteria2 and Cascade. In Cascade, you can select a different port for each exit.",
+      "The panel now uses the IPv4 address you specify for AmneziaWG, XRay and MTProto links and configurations, as well as for domain DNS checks.",
+      "Happ routing rules now also apply to subscriptions with automatic connection selection.",
+      "Reduced VPS load during background statistics collection. Traffic tracking and limit checks continue while the launcher is closed.",
+      "Fixed traffic accounting after XRay restarts. Fixed two Hysteria2 issues that could drop the first connection after a data limit was lifted or show an outdated exit IP after a WARP port change.",
+      "In Keenetic, you can enable Exclusive route for all selected lists at once or for each list individually.",
+      "Update the launcher and the panel on your VPS. If you use Cascade, update the panel on each VPS in the cascade."
     ]
   },
   "launcher": {
-    "version": "1.13.0",
+    "version": "1.13.2",
     "downloads": {
       "macos": {
-        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_universal.dmg",
-        "sha256": "41cf7ed363f54f578be5ca02596f2cc6bda461356fc4bbcf92b4859c6136d245"
+        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.2/Bandju-Panel_1.13.2_universal.dmg",
+        "sha256": "6e9279308a7d17dc011a1e75daf1e745f490f57476a614d26aa040d3b14ca4b4"
       },
       "windows": {
-        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_windows_x64_setup.exe",
-        "sha256": "5f029321f6195d5b43afc853a171213bb97c57ee2b6fbea706ec346d1a1952a9"
+        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.2/Bandju-Panel_1.13.2_windows_x64_setup.exe",
+        "sha256": "318ce8c576c0b9a46e848bd69b829432869593caa8bd8f1291922192b65a751a"
       }
     },
     "panelUpdateContract": 1
@@ -66,14 +70,14 @@
   "panelUpdates": {
     "contract": 1,
     "panel": {
-      "version": "1.13.0",
-      "image": "ghcr.io/bandju/bandju-panel:1.13.0",
+      "version": "1.13.2",
+      "image": "ghcr.io/bandju/bandju-panel:1.13.2",
       "stableImage": "ghcr.io/bandju/bandju-panel:stable",
       "fallbackImages": [
-        "ghcr.dockerproxy.net/bandju/bandju-panel:1.13.0"
+        "ghcr.dockerproxy.net/bandju/bandju-panel:1.13.2"
       ],
-      "buildRef": "1.13.0+abdf4a6",
-      "digest": "sha256:ae7acccd7b6688f9c81bf454c4d144078062cd0a1de16d7349eb99d34a88475d"
+      "buildRef": "1.13.2+d7fc865",
+      "digest": "sha256:ac5e4a9a09423e2ec012682e7788781ebea44c7132ff1de233cfe2987d915fd1"
     }
   },
   "operationalConfig": {
