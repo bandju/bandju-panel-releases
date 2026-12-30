@@ -1,58 +1,102 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "releaseVersion": "1.13.2",
+  "releaseVersion": "1.14.0",
   "scope": "both",
-  "version": "1.13.2",
-  "publishedAt": "2026-12-17T07:59:11.000Z",
-  "notes": "В Telegram теперь можно включить только MTProto, только WEB-прокси или оба способа подключения сразу.\nВ AmneziaWG, XRay, Hysteria2 и Cascade добавили выбор порта WARP. В Cascade для каждого выхода можно выбрать свой порт.\nПанель теперь учитывает заданный вручную IPv4 в ссылках и конфигурациях AmneziaWG, XRay и MTProto, а также при проверке DNS домена.\nВ Happ правила маршрутизации теперь работают и в подписках с автовыбором подключений.\nСнизили нагрузку на VPS при фоновом сборе статистики. Учёт трафика и проверка лимитов продолжают работать при закрытом лаунчере.\nИсправили учёт трафика после перезапуска XRay. В Hysteria2 устранили обрыв первого подключения после снятия лимита и исправили отображение выходного IP после смены порта WARP.\nВ модуле Keenetic можно включить «Эксклюзивный маршрут» для всех выбранных списков или для каждого по отдельности.\nОбновите лаунчер и панель на VPS. Если используете Cascade, обновите панели на всех VPS связки.",
-  "pub_date": "2026-12-17T07:59:11.000Z",
+  "version": "1.14.0",
+  "publishedAt": "2026-12-30T14:51:07.000Z",
+  "notes": "В Cascade теперь можно объединять свои серверы и сторонние подключения, распределять трафик между выходами и назначать резерв для отдельных правил.\nДобавили два новых режима - Xray и AmneziaWG. В каждом можно использовать до пяти выходов. Прежний режим для связи между своими VPS теперь называется AmneziaWG Classic.\nВ режиме Xray можно добавлять ссылки VLESS и Hysteria 2, а также подписки с автовыбором узлов.\nПоддержка HTTP- и SOCKS5-прокси, включая резидентские и ISP-прокси, в качестве выходов Cascade.\nВ режиме AmneziaWG можно импортировать файлы конфигурации .conf и ссылки vpn://.\nПодключения можно выбрать в разделе «Мои серверы». Если у вас только один VPS, в качестве выхода можно использовать стороннее подключение.\nУ каждого режима свои выходы, списки и правила. При переключении между режимами настройки сохраняются.\nНа схеме можно добавлять выходы, менять их настройки и перетаскивать карточки. Сразу видно, какие выходы доступны и для какого выхода назначен резерв.\nДобавили статистику трафика по каждому выходу и отдельно для прямого подключения.\nВ новых режимах для каждого правила можно выбрать основной и резервный выходы, отправить трафик напрямую через входной VPS или заблокировать его.\nЕсли основной выход недоступен, трафик автоматически переходит на назначенный резерв. После восстановления основного выхода трафик возвращается на него.\nДобавили готовые списки сайтов и сервисов. В режиме Xray можно также использовать категории GeoSite и GeoIP.\nСписки маршрутизации можно импортировать и экспортировать. Резервные копии панели теперь включают списки всех трёх режимов. Списки восстанавливаются отдельно от правил и выходов.\nОптимизировали работу Xray и AmneziaWG в Cascade и использование оперативной памяти под нагрузкой.\nУлучшили автоматический подбор MTU для туннелей AmneziaWG.\nИсправили формирование клиентских конфигураций AmneziaWG 2.0, когда MTU не задан. Значение, указанное вручную, сохраняется.\nПовысили надёжность применения настроек при нестабильном SSH-соединении, особенно на Windows.\nУточнили сообщения о недоступных подключениях. При попытке добавить дубликат панель показывает, где уже используется это подключение.\nИсправили полное удаление панели с VPS при работающем каскаде.\nИсправили импорт внешних подписок с балансировкой VLESS.\nЕсли в подписку удалось добавить только часть подключений с другого VPS, при повторной попытке уже добавленные подключения не дублируются.\nУлучшили совместимость с механизмом входа в KeeneticOS.\nЗамок рядом с количеством списков показывает, что хотя бы для одного из них настроен эксклюзивный маршрут.\nИсправили отображение эмодзи и флагов стран в Windows.\nОбновили уведомления, подсказки и сообщения об ошибках.\nУстранили скачки страницы при открытии и закрытии окон настроек Cascade.\nУпростили управление выходами и правилами маршрутизации.\nГотовим мобильную версию Bandju Panel. Скоро вы сможете управлять своими серверами прямо с телефона. Первой станет доступна версия для Android.\nОбновите лаунчер и панель на VPS. Если используете Cascade, обновите панели на всех VPS связки.\nДействующие каскады AmneziaWG сохранятся в режиме Classic. Обновление остановит старый каскад WireGuard. После обновления обеих панелей включите его заново на входном VPS.",
+  "pub_date": "2026-12-30T14:51:07.000Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.2/Bandju-Panel_1.13.2_windows_x64_setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVVVVGp2dmppM0tSN1ZBVkh6cTQ0MXZYYkkrZzFxZlpsejhnRXB6VElxemsxZGUwb2hoSEd0aEVKUGVqZlNqRlQ2dk1VcHRhb0k1a0NvOUFlbkVtemc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3NDAzCWZpbGU6QmFuZGp1IFBhbmVsXzEuMTMuMl94NjQtc2V0dXAuZXhlCm1XQ2VMZ1N5WjBva3BUSkpwOTA4NWVFSDdVWUw5cG9RUnptT0dzSXNWRnF6WWJZQ2VqejdKTytsNXZkd24wY3UrOGNla2x5eTAremZWcWcrY3FtUEJ3PT0K"
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.14.0/Bandju-Panel_1.14.0_windows_x64_setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVdtS1dVclFvT0lkNmtWOFBEL2UwY1ROcHlCb0tRNHB2eEd3SStSOGNNSk9yc1dFWDA1RXFmbS9yVmtBVS9oMlR6ZG1QWFFuVEcwdzdTOXZ0dUhRcUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ0MDU3CWZpbGU6QmFuZGp1IFBhbmVsXzEuMTQuMF94NjQtc2V0dXAuZXhlCnpIZFp6N1ZBbmVrR2hMUTRKOHYwbFVoalRSVmpQbFpRd2VEd1M0V0J4VWhvYmFuMExzaklmUTZYZFg5SFAwcGNIZVc0MXJQR0xIZWRwOHFtNVpBT0J3PT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.2/Bandju-Panel_1.13.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTWRiTDgwSFpqUmZLTy9qWGM4V25SSTUyK0t5c0tyek5YYldmdGFNYzFTcmVMczFHeDJPYU51bUl2QTJQaisvczl2Szh0UFpPbzFJcUkyemtoM0ZNNUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk4NzQ2CWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKQXI0am0wNUF0NThLRmFPa0NQeVQ4ZmtpL1pMaWJSdyt0TXNRZnhqMmFERlhkZGpNL1JsSDJzTzMwcGlSaldVQXRsakZ2SjlXNlhHb1hUR0pQZGFtQnc9PQo="
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.14.0/Bandju-Panel_1.14.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTWEvYXpHQmJhQXVEMkhmQ0kwVE1WWnNreFhNa2JHVnBoKzQ1dGU2WENINlpFVk5ZMVBobmFUYWozZURqSml0SEpRTDJZaUsvSlNBdDZaT3FxVnNjRGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ1ODIzCWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKQ3RBN0JCZlU5MHdWeGUwMWhTK3BsTmt5dkg2QlNsSmdxbEJkVndGbzRHQ29CajBvYzRSUTFwNlZsL1h1TDIyUUorSXpOSnNqeFJIRkt4Y0ZlTmxzQ2c9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.2/Bandju-Panel_1.13.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTWRiTDgwSFpqUmZLTy9qWGM4V25SSTUyK0t5c0tyek5YYldmdGFNYzFTcmVMczFHeDJPYU51bUl2QTJQaisvczl2Szh0UFpPbzFJcUkyemtoM0ZNNUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk4NzQ2CWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKQXI0am0wNUF0NThLRmFPa0NQeVQ4ZmtpL1pMaWJSdyt0TXNRZnhqMmFERlhkZGpNL1JsSDJzTzMwcGlSaldVQXRsakZ2SjlXNlhHb1hUR0pQZGFtQnc9PQo="
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.14.0/Bandju-Panel_1.14.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTWEvYXpHQmJhQXVEMkhmQ0kwVE1WWnNreFhNa2JHVnBoKzQ1dGU2WENINlpFVk5ZMVBobmFUYWozZURqSml0SEpRTDJZaUsvSlNBdDZaT3FxVnNjRGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ1ODIzCWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKQ3RBN0JCZlU5MHdWeGUwMWhTK3BsTmt5dkg2QlNsSmdxbEJkVndGbzRHQ29CajBvYzRSUTFwNlZsL1h1TDIyUUorSXpOSnNqeFJIRkt4Y0ZlTmxzQ2c9PQo="
     }
   },
   "releaseNotes": {
     "ru": [
-      "В Telegram теперь можно включить только MTProto, только WEB-прокси или оба способа подключения сразу.",
-      "В AmneziaWG, XRay, Hysteria2 и Cascade добавили выбор порта WARP. В Cascade для каждого выхода можно выбрать свой порт.",
-      "Панель теперь учитывает заданный вручную IPv4 в ссылках и конфигурациях AmneziaWG, XRay и MTProto, а также при проверке DNS домена.",
-      "В Happ правила маршрутизации теперь работают и в подписках с автовыбором подключений.",
-      "Снизили нагрузку на VPS при фоновом сборе статистики. Учёт трафика и проверка лимитов продолжают работать при закрытом лаунчере.",
-      "Исправили учёт трафика после перезапуска XRay. В Hysteria2 устранили обрыв первого подключения после снятия лимита и исправили отображение выходного IP после смены порта WARP.",
-      "В модуле Keenetic можно включить «Эксклюзивный маршрут» для всех выбранных списков или для каждого по отдельности.",
-      "Обновите лаунчер и панель на VPS. Если используете Cascade, обновите панели на всех VPS связки."
+      "В Cascade теперь можно объединять свои серверы и сторонние подключения, распределять трафик между выходами и назначать резерв для отдельных правил.",
+      "Добавили два новых режима - Xray и AmneziaWG. В каждом можно использовать до пяти выходов. Прежний режим для связи между своими VPS теперь называется AmneziaWG Classic.",
+      "В режиме Xray можно добавлять ссылки VLESS и Hysteria 2, а также подписки с автовыбором узлов.",
+      "Поддержка HTTP- и SOCKS5-прокси, включая резидентские и ISP-прокси, в качестве выходов Cascade.",
+      "В режиме AmneziaWG можно импортировать файлы конфигурации .conf и ссылки vpn://.",
+      "Подключения можно выбрать в разделе «Мои серверы». Если у вас только один VPS, в качестве выхода можно использовать стороннее подключение.",
+      "У каждого режима свои выходы, списки и правила. При переключении между режимами настройки сохраняются.",
+      "На схеме можно добавлять выходы, менять их настройки и перетаскивать карточки. Сразу видно, какие выходы доступны и для какого выхода назначен резерв.",
+      "Добавили статистику трафика по каждому выходу и отдельно для прямого подключения.",
+      "В новых режимах для каждого правила можно выбрать основной и резервный выходы, отправить трафик напрямую через входной VPS или заблокировать его.",
+      "Если основной выход недоступен, трафик автоматически переходит на назначенный резерв. После восстановления основного выхода трафик возвращается на него.",
+      "Добавили готовые списки сайтов и сервисов. В режиме Xray можно также использовать категории GeoSite и GeoIP.",
+      "Списки маршрутизации можно импортировать и экспортировать. Резервные копии панели теперь включают списки всех трёх режимов. Списки восстанавливаются отдельно от правил и выходов.",
+      "Оптимизировали работу Xray и AmneziaWG в Cascade и использование оперативной памяти под нагрузкой.",
+      "Улучшили автоматический подбор MTU для туннелей AmneziaWG.",
+      "Исправили формирование клиентских конфигураций AmneziaWG 2.0, когда MTU не задан. Значение, указанное вручную, сохраняется.",
+      "Повысили надёжность применения настроек при нестабильном SSH-соединении, особенно на Windows.",
+      "Уточнили сообщения о недоступных подключениях. При попытке добавить дубликат панель показывает, где уже используется это подключение.",
+      "Исправили полное удаление панели с VPS при работающем каскаде.",
+      "Исправили импорт внешних подписок с балансировкой VLESS.",
+      "Если в подписку удалось добавить только часть подключений с другого VPS, при повторной попытке уже добавленные подключения не дублируются.",
+      "Улучшили совместимость с механизмом входа в KeeneticOS.",
+      "Замок рядом с количеством списков показывает, что хотя бы для одного из них настроен эксклюзивный маршрут.",
+      "Исправили отображение эмодзи и флагов стран в Windows.",
+      "Обновили уведомления, подсказки и сообщения об ошибках.",
+      "Устранили скачки страницы при открытии и закрытии окон настроек Cascade.",
+      "Упростили управление выходами и правилами маршрутизации.",
+      "Готовим мобильную версию Bandju Panel. Скоро вы сможете управлять своими серверами прямо с телефона. Первой станет доступна версия для Android.",
+      "Обновите лаунчер и панель на VPS. Если используете Cascade, обновите панели на всех VPS связки.",
+      "Действующие каскады AmneziaWG сохранятся в режиме Classic. Обновление остановит старый каскад WireGuard. После обновления обеих панелей включите его заново на входном VPS."
     ],
     "en": [
-      "You can now enable MTProto, the WEB proxy or both for Telegram.",
-      "You can now choose the WARP port in AmneziaWG, XRay, Hysteria2 and Cascade. In Cascade, you can select a different port for each exit.",
-      "The panel now uses the IPv4 address you specify for AmneziaWG, XRay and MTProto links and configurations, as well as for domain DNS checks.",
-      "Happ routing rules now also apply to subscriptions with automatic connection selection.",
-      "Reduced VPS load during background statistics collection. Traffic tracking and limit checks continue while the launcher is closed.",
-      "Fixed traffic accounting after XRay restarts. Fixed two Hysteria2 issues that could drop the first connection after a data limit was lifted or show an outdated exit IP after a WARP port change.",
-      "In Keenetic, you can enable Exclusive route for all selected lists at once or for each list individually.",
-      "Update the launcher and the panel on your VPS. If you use Cascade, update the panel on each VPS in the cascade."
+      "Cascade now lets you combine your own servers with third-party connections, split traffic across exits and set a backup exit for each rule.",
+      "Added two new modes, Xray and AmneziaWG, with up to five exits each. The existing mode for connecting your own VPSs is now called AmneziaWG Classic.",
+      "In Xray mode, you can add VLESS and Hysteria 2 links, as well as subscriptions with automatic node selection.",
+      "Cascade now supports HTTP and SOCKS5 proxies as exits, including residential and ISP proxies.",
+      "In AmneziaWG mode, you can import .conf files and vpn:// links.",
+      "You can select connections from My servers. If you have only one VPS, you can use a third-party connection as an exit.",
+      "Each mode keeps its own exits, lists and rules when you switch modes.",
+      "You can add and edit exits on the diagram and drag cards to reorder them. The diagram shows which exits are available and which ones they back up.",
+      "Traffic statistics now show usage for each exit and for direct connections.",
+      "In the new modes, each rule can use a primary and backup exit, send traffic directly through the entry VPS or block it.",
+      "When the primary exit becomes unavailable, traffic automatically switches to the assigned backup and returns when the primary exit recovers.",
+      "Added ready-made lists of sites and services. Xray also supports GeoSite and GeoIP categories.",
+      "You can import and export routing lists. Panel backups now include lists from all three modes. Lists are restored separately from rules and exits.",
+      "Optimized Cascade performance and memory usage under load for Xray and AmneziaWG.",
+      "Improved automatic MTU selection for AmneziaWG tunnels.",
+      "Fixed AmneziaWG 2.0 client configuration generation when the MTU is unset. Manually specified values are preserved.",
+      "Settings are now applied more reliably over unstable SSH connections, especially on Windows.",
+      "Improved messages for unavailable connections. If you try to add a duplicate, the panel shows which exit already uses that connection.",
+      "Fixed an issue with removing the panel from a VPS while Cascade was active.",
+      "Fixed the import of external subscriptions with load-balanced VLESS profiles.",
+      "If only some connections from another VPS were added to a subscription, retrying skips the ones already added.",
+      "Improved compatibility with KeeneticOS sign-in.",
+      "A lock next to the list count indicates that at least one list uses an exclusive route.",
+      "Fixed how emoji and country flags appear on Windows.",
+      "Updated notifications, tooltips and error messages.",
+      "Fixed page jumps when opening and closing Cascade settings.",
+      "Made it easier to manage exits and routing rules.",
+      "We’re working on a mobile version of Bandju Panel. Soon you’ll be able to manage your servers from your phone. The Android version will be available first.",
+      "Update the launcher and the panel on your VPS. If you use Cascade, update the panel on every VPS in the cascade.",
+      "Existing AmneziaWG cascades will stay in Classic mode. The update will stop legacy WireGuard cascades. After updating both panels, enable the cascade again on the entry VPS."
     ]
   },
   "launcher": {
-    "version": "1.13.2",
+    "version": "1.14.0",
     "downloads": {
       "macos": {
-        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.2/Bandju-Panel_1.13.2_universal.dmg",
-        "sha256": "6e9279308a7d17dc011a1e75daf1e745f490f57476a614d26aa040d3b14ca4b4"
+        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.14.0/Bandju-Panel_1.14.0_universal.dmg",
+        "sha256": "f5e9d4b5b0c953387103d46bae38fbc8da0b638c2de3232860c9eb0a58cc1620"
       },
       "windows": {
-        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.2/Bandju-Panel_1.13.2_windows_x64_setup.exe",
-        "sha256": "318ce8c576c0b9a46e848bd69b829432869593caa8bd8f1291922192b65a751a"
+        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.14.0/Bandju-Panel_1.14.0_windows_x64_setup.exe",
+        "sha256": "00b47bfdc9dbe77cc151fc80d0a787ccbed09425e4c274a50048fe493296e67b"
       }
     },
     "panelUpdateContract": 1
@@ -70,14 +114,14 @@
   "panelUpdates": {
     "contract": 1,
     "panel": {
-      "version": "1.13.2",
-      "image": "ghcr.io/bandju/bandju-panel:1.13.2",
+      "version": "1.14.0",
+      "image": "ghcr.io/bandju/bandju-panel:1.14.0",
       "stableImage": "ghcr.io/bandju/bandju-panel:stable",
       "fallbackImages": [
-        "ghcr.dockerproxy.net/bandju/bandju-panel:1.13.2"
+        "ghcr.dockerproxy.net/bandju/bandju-panel:1.14.0"
       ],
-      "buildRef": "1.13.2+d7fc865",
-      "digest": "sha256:ac5e4a9a09423e2ec012682e7788781ebea44c7132ff1de233cfe2987d915fd1"
+      "buildRef": "1.14.0+36676f5",
+      "digest": "sha256:74aee8c0ffd257867fdeefb6290548b2889c7b76f3370a766fed3469e74e5a7f"
     }
   },
   "operationalConfig": {
